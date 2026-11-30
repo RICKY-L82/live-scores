@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "recordedAt": "2026-11-29T18:42:01.844Z",
-  "updatedAt": "2026-11-30T00:56:54.021Z",
+  "updatedAt": "2026-11-30T02:55:41.554Z",
   "sections": {
     "mlb_fi": [],
     "mlb_p1era": [],
@@ -41,7 +41,9 @@
         "price": "-110",
         "gap": 2.599730480021181,
         "at": "2026-11-29T18:42:01.693Z",
-        "result": null
+        "result": "loss",
+        "closeLine": -4.5,
+        "clv": 0
       },
       {
         "league": "NBA",
@@ -71,7 +73,9 @@
         "price": "-111",
         "gap": 4.047462549471987,
         "at": "2026-11-29T18:42:01.693Z",
-        "result": null
+        "result": "win",
+        "closeLine": 228.5,
+        "clv": 2
       },
       {
         "league": "NBA",
