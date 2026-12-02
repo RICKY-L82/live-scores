@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-03",
+  "recordedAt": "2026-12-02T07:58:46.636Z",
+  "sections": {
+    "mlb_fi": [],
+    "mlb_p1era": [],
+    "mlb_fiw": [],
+    "mlb_ou": [],
+    "mlb_sp": [],
+    "mlb_ml": [],
+    "mlb_ml_edge": [],
+    "nba_ml": [],
+    "nba_sp": [],
+    "nba_ou": [],
+    "nba_h1": [],
+    "nba_sp_watch": [
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Denver Nuggets",
+        "home": "Philadelphia 76ers",
+        "start": "2026-12-03T00:00Z",
+        "pick": "Philadelphia 76ers +6.5",
+        "prob": 0.50000014990049,
+        "edge": -0.028301736891962803,
+        "price": "-112",
+        "gap": 6.231042850076256,
+        "at": "2026-12-02T07:58:46.622Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Sacramento Kings",
+        "home": "Phoenix Suns",
+        "start": "2026-12-03T02:00Z",
+        "pick": "Phoenix Suns -10.5",
+        "prob": 0.50000014990049,
+        "edge": -0.023809373909033815,
+        "price": "-110",
+        "gap": 4.088598999821757,
+        "at": "2026-12-02T07:58:46.622Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Brooklyn Nets",
+        "home": "Oklahoma City Thunder",
+        "start": "2026-12-03T01:00Z",
+        "pick": "Oklahoma City Thunder -11.5",
+        "prob": 0.50000014990049,
+        "edge": -0.03488357102974249,
+        "price": "-115",
+        "gap": 4.0561307032818945,
+        "at": "2026-12-02T07:58:46.622Z",
+        "result": null
+      }
+    ],
+    "nba_ou_watch": [
+      {
+        "league": "NBA",
+        "type": "under",
+        "away": "Memphis Grizzlies",
+        "home": "Detroit Pistons",
+        "start": "2026-12-03T00:00Z",
+        "pick": "小分 Under 217.5",
+        "prob": 0.49999985009951,
+        "edge": -0.023809673710013857,
+        "price": "-110",
+        "gap": 10.076616988884751,
+        "at": "2026-12-02T07:58:46.622Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "under",
+        "away": "Brooklyn Nets",
+        "home": "Oklahoma City Thunder",
+        "start": "2026-12-03T01:00Z",
+        "pick": "小分 Under 221.5",
+        "prob": 0.49999985009951,
+        "edge": -0.019230919131259294,
+        "price": "-108",
+        "gap": 5.355468762713457,
+        "at": "2026-12-02T07:58:46.622Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "under",
+        "away": "New York Knicks",
+        "home": "Milwaukee Bucks",
+        "start": "2026-12-03T01:00Z",
+        "pick": "小分 Under 220.5",
+        "prob": 0.49999985009951,
+        "edge": -0.012195271851709544,
+        "price": "-105",
+        "gap": 4.93090364655697,
+        "at": "2026-12-02T07:58:46.622Z",
+        "result": null
+      }
+    ]
+  }
+}
