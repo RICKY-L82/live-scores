@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-07",
+  "recordedAt": "2026-12-06T18:43:52.906Z",
+  "sections": {
+    "mlb_fi": [],
+    "mlb_p1era": [],
+    "mlb_fiw": [],
+    "mlb_ou": [],
+    "mlb_sp": [],
+    "mlb_ml": [],
+    "mlb_ml_edge": [],
+    "nba_ml": [],
+    "nba_sp": [],
+    "nba_ou": [],
+    "nba_h1": [],
+    "nba_sp_watch": [
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Washington Wizards",
+        "home": "New York Knicks",
+        "start": "2026-12-06T23:00Z",
+        "pick": "New York Knicks -10.5",
+        "prob": 0.50000014990049,
+        "edge": -0.016908062659896417,
+        "price": "-107",
+        "gap": 4.088756589424547,
+        "at": "2026-12-06T18:43:52.885Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Sacramento Kings",
+        "home": "Denver Nuggets",
+        "start": "2026-12-07T02:00Z",
+        "pick": "Denver Nuggets -14.5",
+        "prob": 0.50000014990049,
+        "edge": -0.016908062659896417,
+        "price": "-107",
+        "gap": 2.467702152671766,
+        "at": "2026-12-06T18:43:52.885Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Orlando Magic",
+        "home": "Cleveland Cavaliers",
+        "start": "2026-12-06T23:00Z",
+        "pick": "Orlando Magic +1.5",
+        "prob": 0.49999985009951,
+        "edge": -0.047511462117684644,
+        "price": "-121",
+        "gap": 1.869084962942961,
+        "at": "2026-12-06T18:43:52.885Z",
+        "result": null
+      }
+    ],
+    "nba_ou_watch": [
+      {
+        "league": "NBA",
+        "type": "under",
+        "away": "Milwaukee Bucks",
+        "home": "Utah Jazz",
+        "start": "2026-12-06T22:00Z",
+        "pick": "小分 Under 232.5",
+        "prob": 0.49999985009951,
+        "edge": -0.032710430274321745,
+        "price": "-114",
+        "gap": 7.986014166379192,
+        "at": "2026-12-06T18:43:52.885Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "over",
+        "away": "Washington Wizards",
+        "home": "New York Knicks",
+        "start": "2026-12-06T23:00Z",
+        "pick": "大分 Over 217.5",
+        "prob": 0.50000014990049,
+        "edge": -0.014562956895626478,
+        "price": "-106",
+        "gap": 1.8471994345952396,
+        "at": "2026-12-06T18:43:52.885Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "under",
+        "away": "Orlando Magic",
+        "home": "Cleveland Cavaliers",
+        "start": "2026-12-06T23:00Z",
+        "pick": "小分 Under 222.5",
+        "prob": 0.49999985009951,
+        "edge": -0.016908362460876458,
+        "price": "-107",
+        "gap": 1.3072966987651569,
+        "at": "2026-12-06T18:43:52.885Z",
+        "result": null
+      }
+    ]
+  }
+}
