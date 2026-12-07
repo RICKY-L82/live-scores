@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-08",
+  "recordedAt": "2026-12-07T23:49:50.702Z",
+  "sections": {
+    "mlb_fi": [],
+    "mlb_p1era": [],
+    "mlb_fiw": [],
+    "mlb_ou": [],
+    "mlb_sp": [],
+    "mlb_ml": [],
+    "mlb_ml_edge": [],
+    "nba_ml": [],
+    "nba_sp": [],
+    "nba_ou": [],
+    "nba_h1": [],
+    "nba_sp_watch": [
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Golden State Warriors",
+        "home": "New Orleans Pelicans",
+        "start": "2026-12-08T01:00Z",
+        "pick": "New Orleans Pelicans +2.5",
+        "prob": 0.50000014990049,
+        "edge": -0.023809373909033815,
+        "price": "-110",
+        "gap": 3.8077919594259546,
+        "at": "2026-12-07T23:49:50.675Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Brooklyn Nets",
+        "home": "Chicago Bulls",
+        "start": "2026-12-08T01:00Z",
+        "pick": "Chicago Bulls -1.5",
+        "prob": 0.50000014990049,
+        "edge": -0.03488357102974249,
+        "price": "-115",
+        "gap": 3.193775496670334,
+        "at": "2026-12-07T23:49:50.675Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Charlotte Hornets",
+        "home": "Toronto Raptors",
+        "start": "2026-12-08T00:30Z",
+        "pick": "Charlotte Hornets +5.5",
+        "prob": 0.49999985009951,
+        "edge": -0.019230919131259294,
+        "price": "-108",
+        "gap": 2.480648362420309,
+        "at": "2026-12-07T23:49:50.675Z",
+        "result": null
+      }
+    ],
+    "nba_ou_watch": [
+      {
+        "league": "NBA",
+        "type": "under",
+        "away": "Golden State Warriors",
+        "home": "New Orleans Pelicans",
+        "start": "2026-12-08T01:00Z",
+        "pick": "小分 Under 234.5",
+        "prob": 0.49999985009951,
+        "edge": -0.03488387083072253,
+        "price": "-115",
+        "gap": 5.6761248823109725,
+        "at": "2026-12-07T23:49:50.675Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "over",
+        "away": "Charlotte Hornets",
+        "home": "Toronto Raptors",
+        "start": "2026-12-08T00:30Z",
+        "pick": "大分 Over 207.5",
+        "prob": 0.50000014990049,
+        "edge": -0.023809373909033815,
+        "price": "-110",
+        "gap": 1.698026365153936,
+        "at": "2026-12-07T23:49:50.675Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "under",
+        "away": "Miami Heat",
+        "home": "Indiana Pacers",
+        "start": "2026-12-08T00:00Z",
+        "pick": "小分 Under 232.5",
+        "prob": 0.49999985009951,
+        "edge": -0.012195271851709544,
+        "price": "-105",
+        "gap": 1.5427749274408313,
+        "at": "2026-12-07T23:49:50.675Z",
+        "result": null
+      }
+    ]
+  }
+}
