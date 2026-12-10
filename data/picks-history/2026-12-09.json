@@ -27,7 +27,9 @@
         "price": "-108",
         "gap": 4.1700018257717755,
         "at": "2026-12-08T05:15:16.700Z",
-        "result": null
+        "result": "win",
+        "closeLine": -9.5,
+        "clv": 1
       },
       {
         "league": "NBA",
@@ -59,7 +61,9 @@
         "price": "-112",
         "gap": 1.5429588134549022,
         "at": "2026-12-08T05:15:16.700Z",
-        "result": null
+        "result": "win",
+        "closeLine": 218.5,
+        "clv": 1
       },
       {
         "league": "NBA",
