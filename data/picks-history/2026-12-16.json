@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-16",
+  "recordedAt": "2026-12-15T07:40:21.746Z",
+  "sections": {
+    "mlb_fi": [],
+    "mlb_p1era": [],
+    "mlb_fiw": [],
+    "mlb_ou": [],
+    "mlb_sp": [],
+    "mlb_ml": [],
+    "mlb_ml_edge": [],
+    "nba_ml": [],
+    "nba_sp": [],
+    "nba_ou": [],
+    "nba_h1": [],
+    "nba_sp_watch": [
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Denver Nuggets",
+        "home": "Portland Trail Blazers",
+        "start": "2026-12-16T04:00Z",
+        "pick": "Portland Trail Blazers +1.5",
+        "prob": 0.50000014990049,
+        "edge": -0.019230619330279253,
+        "price": "-108",
+        "gap": 0.6840905562220028,
+        "at": "2026-12-15T07:40:21.718Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "San Antonio Spurs",
+        "home": "Cleveland Cavaliers",
+        "start": "2026-12-16T01:00Z",
+        "pick": "Cleveland Cavaliers +4.5",
+        "prob": 0.50000014990049,
+        "edge": -0.012194972050729502,
+        "price": "-105",
+        "gap": 0.03584950160593614,
+        "at": "2026-12-15T07:40:21.718Z",
+        "result": null
+      }
+    ],
+    "nba_ou_watch": [
+      {
+        "league": "NBA",
+        "type": "under",
+        "away": "Denver Nuggets",
+        "home": "Portland Trail Blazers",
+        "start": "2026-12-16T04:00Z",
+        "pick": "小分 Under 231.5",
+        "prob": 0.49999985009951,
+        "edge": -0.012195271851709544,
+        "price": "-105",
+        "gap": 4.754060608732203,
+        "at": "2026-12-15T07:40:21.718Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "over",
+        "away": "San Antonio Spurs",
+        "home": "Cleveland Cavaliers",
+        "start": "2026-12-16T01:00Z",
+        "pick": "大分 Over 225.5",
+        "prob": 0.50000014990049,
+        "edge": -0.023809373909033815,
+        "price": "-110",
+        "gap": 2.3035982962788637,
+        "at": "2026-12-15T07:40:21.718Z",
+        "result": null
+      }
+    ]
+  }
+}
