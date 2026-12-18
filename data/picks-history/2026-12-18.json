@@ -27,7 +27,9 @@
         "price": "-117",
         "gap": 4.976477348399278,
         "at": "2026-12-17T16:33:28.434Z",
-        "result": null
+        "result": "loss",
+        "closeLine": 1.5,
+        "clv": 1
       },
       {
         "league": "NBA",
@@ -41,7 +43,9 @@
         "price": "-112",
         "gap": 3.9243949447665605,
         "at": "2026-12-17T16:33:28.434Z",
-        "result": null
+        "result": "win",
+        "closeLine": 7.5,
+        "clv": 1
       },
       {
         "league": "NBA",
@@ -55,7 +59,9 @@
         "price": "-112",
         "gap": 1.655412082786205,
         "at": "2026-12-17T16:33:28.434Z",
-        "result": null
+        "result": "win",
+        "closeLine": 3.5,
+        "clv": 1
       }
     ],
     "nba_ou_watch": [
@@ -71,7 +77,9 @@
         "price": "-111",
         "gap": 9.549224677961632,
         "at": "2026-12-17T16:33:28.434Z",
-        "result": null
+        "result": "win",
+        "closeLine": 227.5,
+        "clv": 1
       },
       {
         "league": "NBA",
@@ -85,7 +93,9 @@
         "price": "-113",
         "gap": 6.991367589292651,
         "at": "2026-12-17T16:33:28.434Z",
-        "result": null
+        "result": "win",
+        "closeLine": 226.5,
+        "clv": -1
       },
       {
         "league": "NBA",
@@ -99,7 +109,9 @@
         "price": "-112",
         "gap": 3.6273284360924833,
         "at": "2026-12-17T16:33:28.434Z",
-        "result": null
+        "result": "loss",
+        "closeLine": 234.5,
+        "clv": -1
       }
     ]
   }
