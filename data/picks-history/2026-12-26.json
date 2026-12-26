@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "recordedAt": "2026-12-25T17:14:09.277Z",
-  "updatedAt": "2026-12-25T23:14:57.356Z",
+  "updatedAt": "2026-12-26T01:39:21.044Z",
   "sections": {
     "mlb_fi": [],
     "mlb_p1era": [],
@@ -55,7 +55,9 @@
         "price": "-110",
         "gap": 2.6376830950151557,
         "at": "2026-12-25T17:14:09.256Z",
-        "result": null
+        "result": "win",
+        "closeLine": -6.5,
+        "clv": 0
       }
     ],
     "nba_ou_watch": [
@@ -99,7 +101,9 @@
         "price": "-109",
         "gap": 4.999589639011418,
         "at": "2026-12-25T17:14:09.256Z",
-        "result": null
+        "result": "loss",
+        "closeLine": 226.5,
+        "clv": 0
       }
     ]
   }
