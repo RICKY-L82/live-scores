@@ -59,7 +59,9 @@
         "price": "-106",
         "gap": 2.579074178417615,
         "at": "2026-12-31T17:54:21.745Z",
-        "result": null
+        "result": "win",
+        "closeLine": -2.5,
+        "clv": 0
       }
     ],
     "nba_ou_watch": [
@@ -107,7 +109,9 @@
         "price": "-113",
         "gap": 9.443270468535815,
         "at": "2026-12-31T17:54:21.745Z",
-        "result": null
+        "result": "win",
+        "closeLine": 226.5,
+        "clv": 0
       }
     ]
   }
