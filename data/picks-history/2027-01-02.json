@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "recordedAt": "2027-01-01T18:12:42.212Z",
-  "updatedAt": "2027-01-02T00:21:31.173Z",
+  "updatedAt": "2027-01-02T02:11:00.871Z",
   "sections": {
     "mlb_fi": [],
     "mlb_p1era": [],
@@ -55,7 +55,9 @@
         "price": "-112",
         "gap": 3.2565799356182517,
         "at": "2027-01-01T18:12:42.190Z",
-        "result": null
+        "result": "win",
+        "closeLine": -12.5,
+        "clv": 1
       }
     ],
     "nba_ou_watch": [
