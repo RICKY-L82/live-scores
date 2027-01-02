@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-03",
+  "recordedAt": "2027-01-02T16:54:41.451Z",
+  "sections": {
+    "mlb_fi": [],
+    "mlb_p1era": [],
+    "mlb_fiw": [],
+    "mlb_ou": [],
+    "mlb_sp": [],
+    "mlb_ml": [],
+    "mlb_ml_edge": [],
+    "nba_ml": [],
+    "nba_sp": [],
+    "nba_ou": [],
+    "nba_h1": [],
+    "nba_sp_watch": [
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Brooklyn Nets",
+        "home": "Golden State Warriors",
+        "start": "2027-01-03T01:30Z",
+        "pick": "Brooklyn Nets +7.5",
+        "prob": 0.49999985009951,
+        "edge": -0.019230919131259294,
+        "price": "-108",
+        "gap": 6.041254738419077,
+        "at": "2027-01-02T16:54:41.436Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Utah Jazz",
+        "home": "Oklahoma City Thunder",
+        "start": "2027-01-03T01:00Z",
+        "pick": "Oklahoma City Thunder -12.5",
+        "prob": 0.50000014990049,
+        "edge": -0.009803771668137395,
+        "price": "-104",
+        "gap": 2.826529131601344,
+        "at": "2027-01-02T16:54:41.436Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "spread",
+        "away": "Boston Celtics",
+        "home": "Portland Trail Blazers",
+        "start": "2027-01-03T03:00Z",
+        "pick": "Boston Celtics -1.5",
+        "prob": 0.49999985009951,
+        "edge": -0.009804071469117437,
+        "price": "-104",
+        "gap": 2.7520707866082876,
+        "at": "2027-01-02T16:54:41.436Z",
+        "result": null
+      }
+    ],
+    "nba_ou_watch": [
+      {
+        "league": "NBA",
+        "type": "under",
+        "away": "Minnesota Timberwolves",
+        "home": "Indiana Pacers",
+        "start": "2027-01-03T00:00Z",
+        "pick": "小分 Under 227.5",
+        "prob": 0.49999985009951,
+        "edge": -0.023809673710013857,
+        "price": "-110",
+        "gap": 12.427373790468664,
+        "at": "2027-01-02T16:54:41.436Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "under",
+        "away": "Brooklyn Nets",
+        "home": "Golden State Warriors",
+        "start": "2027-01-03T01:30Z",
+        "pick": "小分 Under 226.5",
+        "prob": 0.49999985009951,
+        "edge": -0.030516581825372646,
+        "price": "-113",
+        "gap": 10.461371784098276,
+        "at": "2027-01-02T16:54:41.436Z",
+        "result": null
+      },
+      {
+        "league": "NBA",
+        "type": "under",
+        "away": "Dallas Mavericks",
+        "home": "Atlanta Hawks",
+        "start": "2027-01-03T00:30Z",
+        "pick": "小分 Under 224.5",
+        "prob": 0.49999985009951,
+        "edge": -0.023809673710013857,
+        "price": "-110",
+        "gap": 9.965268114921287,
+        "at": "2027-01-02T16:54:41.436Z",
+        "result": null
+      }
+    ]
+  }
+}
